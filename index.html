@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NitroRush</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="startScreen" class="overlay">
+    <div class="card">
+      <h1>NITRO<span>RUSH</span></h1>
+      <p>Пешроии кӯҳӣ</p>
+      <button id="startButton">Оғоз кардани мусобиқа</button>
+    </div>
+  </div>
+
+  <div id="hud">
+    <div class="speed"><strong id="speed">0</strong><small>км/соат</small></div>
+    <div class="lap">РАҚАМ <strong id="lap">1 / 3</strong></div>
+  </div>
+
+  <div id="controls">
+    <button data-key="left">◀</button>
+    <button data-key="up">▲</button>
+    <button data-key="right">▶</button>
+  </div>
+
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js"}}
+  </script>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
